@@ -1,5 +1,5 @@
 /* ================================================================
-   STARLINK ULTRANET — site animations & interactions
+   ULTRANET — site animations & interactions
    
    ⚙️  CONTACT CONFIG:
        CLIENT_WHATSAPP  → customer form messages land here (client)
@@ -356,7 +356,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             setTimeout(() => {
                 const waText = encodeURIComponent(
-                    `Hi Starlink Ultranet,\n\n` +
+                    `Hi Ultranet,\n\n` +
                     `Name: ${name}\n` +
                     `Email: ${email}\n` +
                     (phone ? `Phone: ${phone}\n` : '') +
